@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.evgenij.lecture-digest</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/Users/evgenijv/projects/lecture-bot/.venv/bin/python</string>
+        <string>/Users/evgenijv/projects/lecture-bot/lecture_digest.py</string>
+    </array>
+
+    <key>WorkingDirectory</key>
+    <string>/Users/evgenijv/projects/lecture-bot</string>
+
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Hour</key>
+        <integer>11</integer>
+        <key>Minute</key>
+        <integer>0</integer>
+    </dict>
+
+    <key>RunAtLoad</key>
+    <false/>
+
+    <key>StandardOutPath</key>
+    <string>/Users/evgenijv/Desktop/шпаргалки/.logs/launchd-digest.out.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>/Users/evgenijv/Desktop/шпаргалки/.logs/launchd-digest.err.log</string>
+
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/Users/evgenijv/.local/bin:/usr/local/bin:/usr/bin:/bin</string>
+        <key>LANG</key>
+        <string>ru_RU.UTF-8</string>
+    </dict>
+</dict>
+</plist>
